@@ -13,11 +13,6 @@ export default function CategoryIcon({category}:CategoryIconProps) {
         className='text-xl font-bold'
         href={`/order/${category.slug}`}>
         <div className='w-100 h-16 relative'>
-          <Image
-            fill
-            src={`/icon_${category.slug}.svg`}
-            alt="Imagen categoria"                    
-          />
           {category.name}      
         </div>                
       </Link>        

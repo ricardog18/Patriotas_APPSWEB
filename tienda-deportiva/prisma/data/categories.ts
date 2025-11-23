@@ -28,7 +28,7 @@ export const categories = [
         name: "Calcetas"
       },    
       {
-        slug: "accessorios",
+        slug: "accesorios",
         name: "Accesorios"
       },
       {
